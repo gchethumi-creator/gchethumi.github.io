@@ -114,9 +114,10 @@ nav{
     text-decoration-color: var(--light-color);
     text-decoration-thickness: 2px;
     color:var(--light-color);
-    padding: 15px 20px;
+    padding: 12px 28px;
     border-radius: 5px;
     transition: ease-in-out;
+    font-size:18px;
 }
 #nav-ul a:hover{
     background-color: rgba(15, 1, 54, 0.342) ;
@@ -272,7 +273,7 @@ main{
     transition: ease-out 0.2s;
 }
 .glassbox a{
-    font-size: medium;
+    font-size: 18px;
     color:var(--light-color);
     text-decoration: none;
 }
@@ -340,6 +341,7 @@ footer span, h4, p{
 }
 .learn-section ul{
     list-style: none;
+    font-size:18px;
 }
 .learn-section li{
     padding-bottom: 8px;
@@ -349,15 +351,16 @@ footer span, h4, p{
     flex-direction: row;
     grid-area: btnContainer;
     margin-top:20px ;
+    font-size:18px;
 }
  h5{
         font-size:20px;
     }
 .learn-section p, b, ul, h4 , a{
-        font-size: 25px;
+        font-size:18px;
     }
 .learn-section h2{
-        font-size: 30px;
+        font-size: 25px;
     }
 
 
@@ -384,7 +387,7 @@ footer span, h4, p{
     text-align: center;
     min-width:80px;
     position: relative;
-    
+    font-size:20px;
     background-color: var(--text-color);
     color: #c90000;
     font-weight: 700;
@@ -402,7 +405,7 @@ footer span, h4, p{
     text-align: center;
     min-width:100px;
     position: relative;
-    
+    font-size:20px;
     background-color: var(--text-color);
     color: #80254c;
     font-weight: 700;
@@ -435,6 +438,7 @@ footer span, h4, p{
 }
 .contact-section ul{
     list-style: none;
+    font-size:18px;
 }
 .contact-section form > button{
     padding: 10px 15px;
@@ -480,7 +484,7 @@ textarea{
     outline: none;
     border: 4px solid #2e00b8d8;
     box-shadow: 2px 3px 15px 1px rgba(23, 0, 78, 0.459);
-    font-size: large;
+    font-size:16px;
     padding: 5px;
     resize: vertical;
     background-color: rgba(29, 60, 61, 0.459);
@@ -491,9 +495,7 @@ textarea:focus{
     border:4px solid #800040fb;
     box-shadow: 2px 3px 15px 1px rgba(78, 0, 52, 0.459);
 }
-.para{
-    font-size:10px;
-}
+
 
 
 @media screen and (max-width:760px){
