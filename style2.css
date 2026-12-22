@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --light-color:rgb(255, 253, 242);
+    --text-color:rgb(245, 255, 255);
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color:#160d1f ;
+    font-family: "Roboto", sans-serif;
+    color: var(--text-color);
+    min-height:100vh ;
+}
+header{
+    height: 30%;
+    display: flex;
+    justify-content: center;
+}
+main{
+    height:50%;
+    
+}
+
+.contaniner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    position:relative;
+    padding: 40px;
+    width:80%;
+    height:50%;
+    border-radius: 10px;
+    background: linear-gradient(-45deg, #005938,#003259,#2E0059,#590034);
+    background-size: 400% 400%;
+    animation: gradient 12s ease infinite;
+
+}
+
+input{
+    background-color: #2D3027;
+    max-width: 400px;
+    width: 40%;
+    min-width: 200px;
+    height: 50px;
+    border: 2px solid #8affff;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px 5px rgba(0, 255, 255, 0.3);
+    color: #13cfcf;
+    font-size: large;
+    font-weight: 600;
+    padding: 15px 20px;
+    margin: 15px;
+    outline: none;
+    transition: ease-out 0.2s;
+}
+input::placeholder{
+    color:#477272;
+    transition: ease-out 0.2s
+}
+input:focus{
+    border: 2px solid #ff8abb;
+    box-shadow: 5px 5px 15px 5px rgba(255, 0, 140, 0.3);
+    color: #db4282;
+}
+input:focus::placeholder{
+    color:#724755;
+}
+.PW-container{
+    padding: 20px;
+    justify-content: center;
+    display: grid;
+    width: 80%;
+    grid-template-columns: auto auto;
+    grid-template-rows: 20px 60px;
+    column-gap: 10px;
+    grid-template-areas: 
+    "nothing PW-label"
+    "PW-display PW-input";
+   
+}
+
+#generate-btn{
+    margin-top: 50px;
+    background-color: rgba(217, 255, 255,0.5);
+    padding: 15px 20px;
+    border: none;
+    color: var(--text-color);
+    box-shadow: 0px 0px 15px 8px rgba(217, 255, 255,0.2);
+    font-size: large;
+    font-weight: 800;
+    text-align: center;
+    border-radius: 10px;
+    transition: ease-in-out 0.3s;
+     max-width: 300px;
+}
+#generate-btn:hover{
+    background-color: rgba(174, 76, 255, 0.7);
+    box-shadow: 0px 0px 17px 10px rgba(174, 76, 255,0.5);
+}
+@keyframes gradient {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+img{
+    width:30%;
+    justify-self: center;
+    max-width: 300px;
+}
+/*QUIZ*/
+#qContainer{
+    background: rgba(119, 111, 139, 0.342);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.089);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 20px rgba(0, 0, 0, 0.25);
+    height: 60%;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-self: center;
+    padding: 40px 50px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+h5{
+    font-size: larger;
+}
+hr{
+    width: 90%;
+
+}
+#progress{
+    font-size: smaller;
+}
+#restart-btn{
+    margin-top: 50px;
+    background-color: rgba(217, 255, 255,0.5);
+    padding: 15px 20px;
+    border: none;
+    color: var(--text-color);
+    box-shadow: 0px 0px 15px 8px rgba(217, 255, 255,0.2);
+    font-size: large;
+    font-weight: 800;
+    text-align: center;
+    border-radius: 10px;
+    transition: ease-in-out 0.3s;
+     max-width: 300px;
+}
+#restart-btn:hover{
+    background-color: rgba(174, 76, 255, 0.7);
+    box-shadow: 0px 0px 17px 10px rgba(174, 76, 255,0.5);
+}
+button{
+    background: rgba(18, 10, 37, 0.377);
+    color: var(--text-color);
+    width: 80%;
+    text-align: left;
+    font-size: large;
+    font-weight: 550;
+    padding:6px 30px;
+    margin: 3px;
+    border-radius:3px ;
+    border: none;
+    box-shadow: 2px 2px 5px 2px rgba(0, 255, 234, 0.096);
+}
+button:hover{
+    box-shadow: 2px 2px 5px 2px rgba(0, 255, 234, 0.315);
+    cursor: pointer;
+    border:2px solid rgba(0, 255, 234, 0.541);
+    color: rgb(0, 255, 234);
+}
+.hidden{
+    display: none;
+}
+
+/*FOOTER*/
+footer{
+    color:rgb(244, 241, 255);
+    background-color:rgba(0, 0, 0, 0.425);
+    position: relative;
+    bottom: 0; 
+    display: grid;
+    width: 100%;
+    height: 20%;
+    grid-template-columns: none;
+    grid-template-rows: 100px 50px 50px;
+    grid-template-areas: 
+    "logo"
+    "h4"
+    "copyright";
+}
+footer span, h4, p{
+    align-self: center;
+    justify-self: center;
+}
+
+#icon-footer a{
+    color:rgba(249, 241, 255, 1.00);
+    text-decoration:none ;
+    font-style: italic;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-size: small;
+    padding-top:10px;
+     margin-left:40%;
+}
+@media screen and (max-width:760px) {
+    input{
+        width:150px ;
+        max-width: 200px;
+        min-width: 100px;
+        font-size: 15px;
+    }
+    .contaniner{
+        width: 95%;
+        padding: 5px;
+        padding-top: 10px;
+         padding-bottom: 20px;
+    }
+    .qContainer{
+        width: 100%;
+         padding: 10px 5px;
+    }
+    .qBox{
+       width: 100%;
+        padding: 0; 
+    }
+    .opt-container{
+        width: 100%;
+        padding: 0;
+    }
+    button{
+        width: 100%;
+        font-size: small;
+        font-weight: 500;
+    }
+}
