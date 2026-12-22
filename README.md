@@ -18,7 +18,7 @@ simple explanations and interactive features.</p>
   <img width="45px" alt="image" src="https://github.com/user-attachments/assets/33f4e8df-ca26-419b-b48c-bc976eabaaff" />
 </div>
 </br>
-<h5>This is an interactive site where users can understand the importance of digital well-being, learn while playing, watching educative videos, quizzing themselves... </h5>
+<h5>This is an Responsive and Interactive Website where users can understand the importance of digital well-being, learn while playing, watching educative videos, quizzing themselves... </h5>
 <img width="300px alt="Screenshot 2026-12-22 141742" src="https://github.com/user-attachments/assets/da459234-d8ff-420a-839c-6aa32d4f6853" />
 <img width="300px" alt="AdobeExpressPhotos_544f9dcbe7764b6b96310917d114a1f2_CopyEdited" src="https://github.com/user-attachments/assets/54d03cd6-b126-4c27-b051-65461e6feea4" />
 </br>
